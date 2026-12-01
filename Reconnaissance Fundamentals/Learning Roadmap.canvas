@@ -1,0 +1,127 @@
+{
+  "nodes": [
+    {
+      "id": "l00",
+      "type": "file",
+      "file": "Reconnaissance Fundamentals/00 - Course Introduction/00 - Course Introduction.md",
+      "x": 0,
+      "y": 0,
+      "width": 390,
+      "height": 220
+    },
+    {
+      "id": "l01",
+      "type": "file",
+      "file": "Reconnaissance Fundamentals/01 - Introduction to Reconnaissance/01 - Introduction to Reconnaissance.md",
+      "x": 440,
+      "y": 0,
+      "width": 390,
+      "height": 220
+    },
+    {
+      "id": "l02",
+      "type": "file",
+      "file": "Reconnaissance Fundamentals/02 - Passive Reconnaissance and OSINT/02 - Passive Reconnaissance and OSINT.md",
+      "x": 880,
+      "y": 0,
+      "width": 390,
+      "height": 220
+    },
+    {
+      "id": "l03",
+      "type": "file",
+      "file": "Reconnaissance Fundamentals/03 - Active Reconnaissance and Attack Surface Mapping/03 - Active Reconnaissance and Attack Surface Mapping.md",
+      "x": 0,
+      "y": 290,
+      "width": 390,
+      "height": 220
+    },
+    {
+      "id": "l04",
+      "type": "file",
+      "file": "Reconnaissance Fundamentals/04 - Understanding Vulnerabilities/04 - Understanding Vulnerabilities.md",
+      "x": 440,
+      "y": 290,
+      "width": 390,
+      "height": 220
+    },
+    {
+      "id": "l06",
+      "type": "file",
+      "file": "Reconnaissance Fundamentals/06 - Local System Scanning/06 - Local System Scanning.md",
+      "x": 880,
+      "y": 290,
+      "width": 390,
+      "height": 220
+    },
+    {
+      "id": "l07",
+      "type": "file",
+      "file": "Reconnaissance Fundamentals/07 - AI for Reconnaissance/07 - AI for Reconnaissance.md",
+      "x": 0,
+      "y": 580,
+      "width": 390,
+      "height": 220
+    },
+    {
+      "id": "l08",
+      "type": "file",
+      "file": "Reconnaissance Fundamentals/08 - Introduction to Metasploit/08 - Introduction to Metasploit.md",
+      "x": 440,
+      "y": 580,
+      "width": 390,
+      "height": 220
+    }
+  ],
+  "edges": [
+    {
+      "id": "e0",
+      "fromNode": "l00",
+      "fromSide": "right",
+      "toNode": "l01",
+      "toSide": "left"
+    },
+    {
+      "id": "e1",
+      "fromNode": "l01",
+      "fromSide": "right",
+      "toNode": "l02",
+      "toSide": "left"
+    },
+    {
+      "id": "e2",
+      "fromNode": "l02",
+      "fromSide": "right",
+      "toNode": "l03",
+      "toSide": "left"
+    },
+    {
+      "id": "e3",
+      "fromNode": "l03",
+      "fromSide": "right",
+      "toNode": "l04",
+      "toSide": "left"
+    },
+    {
+      "id": "e4",
+      "fromNode": "l04",
+      "fromSide": "right",
+      "toNode": "l06",
+      "toSide": "left"
+    },
+    {
+      "id": "e5",
+      "fromNode": "l06",
+      "fromSide": "right",
+      "toNode": "l07",
+      "toSide": "left"
+    },
+    {
+      "id": "e6",
+      "fromNode": "l07",
+      "fromSide": "right",
+      "toNode": "l08",
+      "toSide": "left"
+    }
+  ]
+}

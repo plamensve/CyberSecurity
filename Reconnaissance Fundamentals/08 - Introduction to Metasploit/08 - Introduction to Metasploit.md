@@ -15,6 +15,7 @@ source: "08-Introduction-to-Metasploit (1).pdf"
 - [ ] [[08.1 - Framework и module taxonomy]]
 - [ ] [[08.2 - Core workflow и конфигурация]]
 - [ ] [[08.3 - Payloads Meterpreter и оперативен риск]]
+- [ ] [[08.4 - Reverse and Bind Shell]]
 - [ ] [[08 - Diagram]]
 - [ ] [[08 - Review]]
 
